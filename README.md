@@ -1,85 +1,93 @@
-2. Portfolio Website — README.md
 # Portfolio Website
 
-## Project Overview
+## Overview
 
-A personal portfolio website developed to showcase my skills, projects, technical knowledge, and professional profile as a Full Stack Developer.
+This is my personal portfolio website developed to showcase my technical skills, projects, professional experience, and contact information. The website features a modern, responsive design and serves as a central hub for recruiters to explore my work and GitHub repositories.
 
-The website provides information about my background, skills, projects, and contact details in a clean and responsive design.
+---
 
 ## Features
 
 - Responsive portfolio design
-- About me section
-- Skills showcase
-- Project details
-- Resume download option
-- Contact section
-- Social media and GitHub integration
+- Professional introduction
+- About Me section
+- Technical Skills section
+- Project showcase
+- Resume download
+- Contact information
+- GitHub and LinkedIn integration
+- Responsive layout for desktop and mobile devices
+
+---
 
 ## Technologies Used
 
 - HTML5
 - CSS3
-- JavaScript
+- Font Awesome
+- Responsive Web Design
 
-## Sections Included
+---
+
+## Sections
 
 ### Home
-Introduction and professional summary.
+
+Professional introduction with social media links and resume download.
 
 ### About
-Information about my skills, education, and career background.
 
-### Skills
-Technical skills including:
+Career objective and professional background.
+
+### Technical Skills
 
 - C#
-- ASP.NET Core
+- ASP.NET Core MVC
+- ASP.NET Core Web API
 - React.js
 - JavaScript
 - SQL Server
-- HTML
-- CSS
+- HTML5
+- CSS3
+- AI Tools
 
 ### Projects
-Showcase of developed applications including:
 
-- Employee Management System
+- Employee Management System (Full Stack)
+- Employee Management System – ASP.NET Core MVC
+- Employee Management System – ASP.NET Core Web API
+- Hotel Management System
+- Portfolio Website
+- Ice Cream Landing Page Website
 
 ### Contact
-Provides ways to connect professionally.
+
+Email, phone number, GitHub, LinkedIn, and location.
+
+---
 
 ## Installation
 
-1. Clone this repository:
-
-
-git clone <repository-url>
-
+1. Clone this repository.
 
 2. Open the project folder.
 
-3. Run:
+3. Open `index.html` in your web browser.
 
+---
 
-index.html
+## Future Enhancements
 
+- Dark/Light mode toggle
+- Project filtering
+- Contact form with email integration
+- Animations and interactive effects
 
-in your browser.
-
-## Screenshots
-
-(Add website screenshots here)
-
-## Deployment
-
-The portfolio website can be deployed using:
-
-- GitHub Pages
-- Netlify
-- Vercel
+---
 
 ## Author
 
-Lakshmi Priya
+**Lakshmi Priya**
+
+GitHub:
+https://github.com/lakshmiraj070-arch
